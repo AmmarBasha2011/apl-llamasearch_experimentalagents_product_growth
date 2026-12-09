@@ -1,20 +1,20 @@
 {
-  "name": "llamasearch_experimentalagents_product_growth",
-  "package": "llamasearch-experimentalagents-product-growth",
-  "version": "1.0.0",
-  "title": "مكتبة llamasearch_experimentalagents_product_growth — مكتبة llamasearch_experimentalagents_product_growth للغة APL للغة APL",
-  "description": "مكتبة llamasearch_experimentalagents_product_growth للغة APL. كلمات عربية للغة APL تلف حزمة llamasearch_experimentalagents_product_growth.",
-  "entry": "llamasearch_experimentalagents_product_growth_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "llamasearch-experimentalagents-product-growth"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "llamasearch_experimentalagents_product_growth"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-llamasearch_experimentalagents_product_growth"
+ "name": "llamasearch_experimentalagents_product_growth",
+ "package": "llamasearch-experimentalagents-product-growth",
+ "version": "1.0.0",
+ "title": "مكتبة llamasearch_experimentalagents_product_growth للغة APL",
+ "description": "مكتبة llamasearch_experimentalagents_product_growth للغة APL. كلمات عربية للغة APL تلف حزمة llamasearch_experimentalagents_product_growth.",
+ "entry": "llamasearch_experimentalagents_product_growth_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "llamasearch-experimentalagents-product-growth"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "llamasearch_experimentalagents_product_growth"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-llamasearch_experimentalagents_product_growth"
 }
